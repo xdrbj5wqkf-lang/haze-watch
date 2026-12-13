@@ -1620,3 +1620,11 @@ hour,place,obs_pm,obs_station,cams_now,cams_plus24,score_now,score_plus24,est_pl
 2026-12-13T04:00:00,bt,14.1,Kuala Lumpur + Cheras,12,15,0,0,15.8
 2026-12-13T04:00:00,ah,13.0,Kuala Lumpur + Cheras,12,15,0,1,15.4
 2026-12-13T04:00:00,gis,13.9,Kuala Lumpur + Cheras,12,15,0,0,15.7
+2026-12-13T19:00:00,bd,33.0,Jalan Beringin,10,30,4,0,38.5
+2026-12-13T19:00:00,s16,,,10,30,4,0,30.0
+2026-12-13T19:00:00,klgcc,33.0,Jalan Beringin,10,30,4,0,38.5
+2026-12-13T19:00:00,saujana,,,10,30,4,0,30.0
+2026-12-13T19:00:00,mk,33.0,Jalan Beringin,10,30,4,0,38.5
+2026-12-13T19:00:00,bt,24.9,Lorong Timur,10,30,4,0,35.5
+2026-12-13T19:00:00,ah,,,10,30,4,0,30.0
+2026-12-13T19:00:00,gis,33.0,Jalan Beringin,10,30,4,0,38.5
