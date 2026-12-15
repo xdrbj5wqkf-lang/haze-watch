@@ -1636,3 +1636,11 @@ hour,place,obs_pm,obs_station,cams_now,cams_plus24,score_now,score_plus24,est_pl
 2026-12-14T08:00:00,bt,17.3,Batu Muda + Cheras + Petaling Jaya,18,20,3,0,19.7
 2026-12-14T08:00:00,ah,17.5,Cheras + Batu Muda,18,20,4,0,19.8
 2026-12-14T08:00:00,gis,18.5,Petaling Jaya + Batu Muda + Cheras,18,20,3,0,20.2
+2026-12-15T06:00:00,bd,14.5,Cheras,16,12,3,0,11.4
+2026-12-15T06:00:00,s16,14.5,Cheras,16,12,3,0,11.4
+2026-12-15T06:00:00,klgcc,14.5,Cheras,16,12,3,0,11.4
+2026-12-15T06:00:00,saujana,14.5,Cheras,16,12,3,0,11.4
+2026-12-15T06:00:00,mk,14.5,Cheras,16,12,3,0,11.4
+2026-12-15T06:00:00,bt,14.5,Cheras,16,12,3,0,11.4
+2026-12-15T06:00:00,ah,14.5,Cheras,16,12,2,0,11.4
+2026-12-15T06:00:00,gis,14.5,Cheras,16,12,3,0,11.4
