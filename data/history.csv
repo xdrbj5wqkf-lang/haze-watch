@@ -1660,3 +1660,11 @@ hour,place,obs_pm,obs_station,cams_now,cams_plus24,score_now,score_plus24,est_pl
 2026-12-16T14:00:00,bt,14.5,Lorong Timur,49,23,0,0,10.3
 2026-12-16T14:00:00,ah,14.9,Cheras + Batu Muda,49,23,0,0,10.5
 2026-12-16T14:00:00,gis,14.0,Petaling Jaya + Batu Muda + Cheras,49,23,0,0,10.1
+2026-12-16T22:00:00,bd,16.8,Petaling Jaya + Batu Muda + Cheras,17,19,0,0,18.9
+2026-12-16T22:00:00,s16,18.1,Petaling Jaya + Cheras,17,19,0,0,19.4
+2026-12-16T22:00:00,klgcc,18.4,Petaling Jaya,17,19,0,0,19.5
+2026-12-16T22:00:00,saujana,20.5,Shah Alam + Petaling Jaya,17,19,0,0,20.3
+2026-12-16T22:00:00,mk,16.0,Batu Muda + Petaling Jaya + Cheras,17,19,0,0,18.6
+2026-12-16T22:00:00,bt,15.1,Batu Muda + Cheras + Petaling Jaya,17,19,0,0,18.3
+2026-12-16T22:00:00,ah,15.8,Cheras + Batu Muda,17,19,0,0,18.6
+2026-12-16T22:00:00,gis,16.2,Petaling Jaya + Batu Muda + Cheras,17,19,0,0,18.7
