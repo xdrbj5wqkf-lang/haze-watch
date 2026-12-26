@@ -1996,3 +1996,11 @@ hour,place,obs_pm,obs_station,cams_now,cams_plus24,score_now,score_plus24,est_pl
 2026-12-26T08:00:00,bt,14.2,Kuala Lumpur + Batu Muda + Cheras,18,8,1,0,6.6
 2026-12-26T08:00:00,ah,15.5,Kuala Lumpur + Cheras + Batu Muda,18,8,0,0,7.1
 2026-12-26T08:00:00,gis,17.3,Jalan Beringin,18,8,1,0,7.7
+2026-12-26T15:00:00,bd,16.3,Petaling Jaya + Batu Muda + Cheras,38,42,0,0,34.0
+2026-12-26T15:00:00,s16,18.1,Petaling Jaya + Cheras,38,42,0,0,34.7
+2026-12-26T15:00:00,klgcc,18.4,Petaling Jaya,38,42,0,0,34.8
+2026-12-26T15:00:00,saujana,21.6,Shah Alam + Petaling Jaya,38,42,0,0,36.0
+2026-12-26T15:00:00,mk,15.1,Batu Muda + Petaling Jaya + Cheras,38,42,0,0,33.6
+2026-12-26T15:00:00,bt,14.0,Batu Muda + Cheras + Petaling Jaya,38,42,0,0,33.2
+2026-12-26T15:00:00,ah,15.1,Cheras + Batu Muda,38,42,0,0,33.6
+2026-12-26T15:00:00,gis,15.4,Petaling Jaya + Batu Muda + Cheras,38,42,0,0,33.7
