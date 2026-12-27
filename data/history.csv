@@ -2036,3 +2036,11 @@ hour,place,obs_pm,obs_station,cams_now,cams_plus24,score_now,score_plus24,est_pl
 2026-12-27T12:00:00,bt,12.8,Kuala Lumpur + Batu Muda + Cheras,40,68,0,0,58.0
 2026-12-27T12:00:00,ah,14.8,Kuala Lumpur + Cheras + Batu Muda,40,68,0,0,58.7
 2026-12-27T12:00:00,gis,12.2,Kuala Lumpur + Batu Muda + Cheras,40,68,0,0,57.8
+2026-12-27T18:00:00,bd,11.1,Kuala Lumpur + Batu Muda + Cheras,17,42,0,0,39.8
+2026-12-27T18:00:00,s16,12.4,Kuala Lumpur + Cheras + Shah Alam,17,42,0,0,40.3
+2026-12-27T18:00:00,klgcc,11.4,Kuala Lumpur + Batu Muda + Cheras,17,42,0,0,39.9
+2026-12-27T18:00:00,saujana,10.3,Shah Alam,17,42,0,0,39.5
+2026-12-27T18:00:00,mk,10.4,Kuala Lumpur + Batu Muda + Cheras,17,42,0,0,39.6
+2026-12-27T18:00:00,bt,10.5,Kuala Lumpur + Batu Muda + Cheras,17,42,0,0,39.6
+2026-12-27T18:00:00,ah,13.3,Kuala Lumpur + Cheras + Batu Muda,17,42,0,0,40.6
+2026-12-27T18:00:00,gis,10.4,Kuala Lumpur + Batu Muda + Cheras,17,42,0,0,39.6
