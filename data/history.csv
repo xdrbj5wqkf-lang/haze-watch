@@ -2188,3 +2188,11 @@ hour,place,obs_pm,obs_station,cams_now,cams_plus24,score_now,score_plus24,est_pl
 2027-01-02T00:00:00,bt,12.3,Batu Muda + Cheras + Petaling Jaya,31,35,0,0,28.1
 2027-01-02T00:00:00,ah,12.2,Cheras + Batu Muda,31,35,0,0,28.1
 2027-01-02T00:00:00,gis,9.4,Jalan Beringin,31,35,0,0,27.1
+2027-01-02T06:00:00,bd,13.7,Petaling Jaya + Batu Muda + Cheras,15,12,1,0,11.5
+2027-01-02T06:00:00,s16,15.6,Petaling Jaya + Cheras,15,12,1,0,12.2
+2027-01-02T06:00:00,klgcc,17.1,Petaling Jaya,15,12,1,0,12.8
+2027-01-02T06:00:00,saujana,20.3,Shah Alam + Petaling Jaya,15,12,1,0,13.9
+2027-01-02T06:00:00,mk,12.8,Batu Muda + Petaling Jaya + Cheras,15,12,1,0,11.2
+2027-01-02T06:00:00,bt,11.0,Batu Muda + Cheras + Petaling Jaya,15,12,1,0,10.5
+2027-01-02T06:00:00,ah,9.5,Cheras + Batu Muda,15,12,1,0,10.0
+2027-01-02T06:00:00,gis,13.1,Petaling Jaya + Batu Muda + Cheras,15,12,1,0,11.3
